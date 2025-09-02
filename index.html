@@ -1,0 +1,266 @@
+/* style.css */
+:root {
+  --dourado: #D4AF37;
+  --branco: #ffffff;
+  --bege: #fdf8f2;
+  --texto: #4b3b1f;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Playfair Display', serif;
+  background-color: var(--bege);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+header {
+  background-color: var(--branco);
+  color: var(--dourado);
+  padding: 2em 1em;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+nav {
+  background-color: var(--dourado);
+  display: flex;
+  justify-content: center;
+  gap: 2em;
+  padding: 1em;
+}
+
+nav a {
+  color: var(--branco);
+  text-decoration: none;
+  font-weight: bold;
+  transition: opacity 0.3s ease;
+}
+
+nav a:hover {
+  opacity: 0.8;
+}
+
+main {
+  padding: 2em;
+}
+
+section {
+  background-color: var(--branco);
+  padding: 2em;
+  border-radius: 8px;
+  margin-bottom: 2em;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+footer {
+  background-color: var(--dourado);
+  color: var(--branco);
+  text-align: center;
+  padding: 1.5em;
+  margin-top: 3em;
+}
+
+img.capa {
+  width: 100%;
+  height: auto;
+  border-radius: 0;
+  margin-bottom: 2em;
+}
+
+ul.produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1em;
+  list-style: none;
+}
+
+ul.produtos li {
+  background: var(--bege);
+  border: 1px solid #ddd;
+  padding: 1em;
+  border-radius: 6px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 1em;
+  }
+}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Beleza Dourada</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Beleza Dourada</h1>
+    <p>Elegância em cada detalhe</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="produtos.html">Produtos</a>
+    <a href="carrinho.html">Carrinho</a>
+    <a href="contato.html">Contato</a>
+    <a href="social.html">Social</a>
+  </nav>
+
+  <main>
+    <img src="imagens/capa.jpg" alt="Imagem de capa" class="capa">
+
+    <section>
+      <h2>Bem-vindo</h2>
+      <p>Descubra produtos que realçam a beleza com sofisticação e qualidade.</p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Beleza Dourada
+  </footer>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Produtos - Beleza Dourada</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header><h1>Nossos Produtos</h1></header>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="produtos.html">Produtos</a>
+    <a href="carrinho.html">Carrinho</a>
+    <a href="contato.html">Contato</a>
+    <a href="social.html">Social</a>
+  </nav>
+
+  <main>
+    <section>
+      <ul class="produtos">
+        <li><h3>Batom Luxo</h3><p>R$ 49,90</p></li>
+        <li><h3>Creme Facial</h3><p>R$ 79,90</p></li>
+        <li><h3>Máscara Ouro</h3><p>R$ 89,90</p></li>
+        <li><h3>Perfume Floral</h3><p>R$ 129,90</p></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Beleza Dourada
+  </footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrinho - Beleza Dourada</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header><h1>Seu Carrinho</h1></header>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="produtos.html">Produtos</a>
+    <a href="carrinho.html">Carrinho</a>
+    <a href="contato.html">Contato</a>
+    <a href="social.html">Social</a>
+  </nav>
+
+  <main>
+    <section>
+      <p>Seu carrinho está vazio no momento.</p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Beleza Dourada
+  </footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Contato - Beleza Dourada</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header><h1>Fale Conosco</h1></header>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="produtos.html">Produtos</a>
+    <a href="carrinho.html">Carrinho</a>
+    <a href="contato.html">Contato</a>
+    <a href="social.html">Social</a>
+  </nav>
+
+  <main>
+    <section>
+      <form>
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome"><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="mensagem">Mensagem:</label><br>
+        <textarea id="mensagem" name="mensagem" rows="5"></textarea><br><br>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Beleza Dourada
+  </footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Social - Beleza Dourada</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header><h1>Conecte-se Conosco</h1></header>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="produtos.html">Produtos</a>
+    <a href="carrinho.html">Carrinho</a>
+    <a href="contato.html">Contato</a>
+    <a href="social.html">Social</a>
+  </nav>
+
+  <main>
+    <section>
+
+      
